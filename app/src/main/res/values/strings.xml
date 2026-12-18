@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal Cache Cleaner</string>
+    <string name="service_name">Cache Cleaner Auto-Tap</string>
+    <string name="service_description">Automatically opens each app storage page and taps Clear Cache. Never taps Clear Data.</string>
+</resources>
